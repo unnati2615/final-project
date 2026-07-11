@@ -1,0 +1,121 @@
+product_id,product_name,category,subcategory,cost_price
+1,Electronic Mini 1,Electronics,Headphones,3507.48
+2,Electronic Lite 2,Electronics,Cameras,4693.11
+3,electronic air 3,Electronics,Headphones,3968.73
+4,  Electronic Air 4  ,Electronics,Laptops,3368.76
+5,electronic pro 5,Electronics,Headphones,942.3
+6,Electronic Ultra 6,Electronics,Laptops,2457.04
+7,ELECTRONIC LITE 7,Electronics,Laptops,1514.17
+8,Electronic Air 8,Electronics,Mobiles,4183.84
+9,Electronic Ultra 9,Electronics,Mobiles,3109.26
+10,ELECTRONIC LITE 10,Electronics,Cameras,4165.16
+11,  Electronic Smart 11  ,Electronics,Laptops,1853.28
+12,Electronic Smart 12,Electronics,Laptops,3774.34
+13,Electronic Plus 13,Electronics,Cameras,1581.87
+14,electronic plus 14,Electronics,Cameras,4738.29
+15,Electronic Smart 15,Electronics,Cameras,3901.71
+16,Electronic Lite 16,Electronics,Cameras,4016.23
+17,  Electronic Mini 17  ,Electronics,Laptops,2428.92
+18,Electronic Air 18,Electronics,Headphones,3571.43
+19,  Electronic Mini 19  ,Electronics,Mobiles,843.55
+20,  Electronic Air 20  ,Electronics,Cameras,2215.49
+21,Electronic Smart 21,Electronics,Laptops,4655.84
+22,electronic pro 22,Electronics,Cameras,1901.11
+23,electronic max 23,Electronics,Cameras,189.53
+24,Electronic Ultra 24,Electronics,Mobiles,731.12
+25,Electronic Smart 25,Electronics,Headphones,737.02
+26,Electronic Smart 26,Electronics,Cameras,4533.99
+27,ELECTRONIC MINI 27,Electronics,Mobiles,790.12
+28,Electronic Max 28,Electronics,Cameras,1226.32
+29,ELECTRONIC PRO 29,Electronics,Mobiles,3212.81
+30,  Electronic Max 30  ,Electronics,Cameras,4530.48
+31,Clothing Air 31,Clothing,Men,3606.79
+32,  Clothing Classic 32  ,Clothing,Kids,1796.44
+33,Clothing Lite 33,Clothing,Footwear,473.79
+34,Clothing Max 34,Clothing,Kids,2743.21
+35,Clothing Classic 35,Clothing,Men,265.5
+36,CLOTHING ULTRA 36,Clothing,Footwear,130.4
+37,CLOTHING ULTRA 37,Clothing,Men,3302.67
+38,Clothing Elite 38,Clothing,Men,1695.97
+39,Clothing Ultra 39,Clothing,Men,4076.87
+40,Clothing Smart 40,Clothing,Women,2418.73
+41,  Clothing Lite 41  ,Clothing,Women,3892.14
+42,CLOTHING PRO 42,Clothing,Footwear,266.84
+43,clothing pro 43,Clothing,Women,1584.88
+44,Clothing Air 44,Clothing,Footwear,231.27
+45,clothing mini 45,Clothing,Women,3915.17
+46,  Clothing Mini 46  ,Clothing,Kids,1871.69
+47,Clothing Smart 47,Clothing,Footwear,1963.89
+48,Clothing Smart 48,Clothing,Women,1868.37
+49,Clothing Max 49,Clothing,Kids,440.69
+50,CLOTHING AIR 50,Clothing,Women,557.86
+51,clothing mini 51,Clothing,Kids,3032.98
+52,Clothing Lite 52,Clothing,Footwear,1790.16
+53,Clothing Ultra 53,Clothing,Men,2202.96
+54,Clothing Max 54,Clothing,Men,2060.74
+55,  Clothing Pro 55  ,Clothing,Women,3057.49
+56,  Clothing Pro 56  ,Clothing,Footwear,1218.18
+57,clothing ultra 57,Clothing,Kids,2857.86
+58,Clothing Smart 58,Clothing,Women,1891.47
+59,  Clothing Elite 59  ,Clothing,Men,1866.4
+60,CLOTHING MINI 60,Clothing,Kids,611.57
+61,Home Smart 61,Home,Furniture,4572.04
+62,Home Mini 62,Home,Kitchen,3534.99
+63,HOME ELITE 63,Home,Furniture,4586.57
+64,  Home Plus 64  ,Home,Bedding,4271.49
+65,Home Lite 65,Home,Bedding,2253.3
+66,Home Ultra 66,Home,Kitchen,3562.23
+67,Home Mini 67,Home,Decor,3573.46
+68,Home Ultra 68,Home,Furniture,650.74
+69,HOME LITE 69,Home,Furniture,2495.41
+70,Home Air 70,Home,Decor,2363.66
+71,Home Elite 71,Home,Furniture,375.45
+72,Home Smart 72,Home,Bedding,3857.36
+73,Home Lite 73,Home,Kitchen,3229.58
+74,Home Smart 74,Home,Bedding,1755.35
+75,Home Lite 75,Home,Furniture,4558.03
+76,Home Max 76,Home,Kitchen,1555.42
+77,Home Ultra 77,Home,Furniture,1166.08
+78,HOME MAX 78,Home,Decor,3193.53
+79,Home Lite 79,Home,Decor,3091.42
+80,Home Air 80,Home,Kitchen,2979.45
+81,Home Lite 81,Home,Furniture,3617.13
+82,  Home Elite 82  ,Home,Decor,4325.72
+83,Home Pro 83,Home,Kitchen,3866.56
+84,Home Plus 84,Home,Decor,2112.1
+85,Home Smart 85,Home,Kitchen,2750.61
+86,HOME SMART 86,Home,Decor,4046.38
+87,Home Mini 87,Home,Bedding,3458.64
+88,Home Smart 88,Home,Furniture,2348.99
+89,  Home Elite 89  ,Home,Decor,4314.35
+90,Home Ultra 90,Home,Decor,697.29
+91,Book Air 91,Books,Comics,1629.62
+92,BOOK MAX 92,Books,Academic,1277.2
+93,BOOK PRO 93,Books,Fiction,1951.54
+94,Book Plus 94,Books,Academic,4516.44
+95,Book Elite 95,Books,Comics,989.68
+96,Book Smart 96,Books,Non-Fiction,2360.73
+97,  Book Smart 97  ,Books,Comics,4728.9
+98,BOOK PLUS 98,Books,Academic,1796.83
+99,Book Mini 99,Books,Fiction,4417.58
+100,Book Mini 100,Books,Academic,4243.5
+101,Book Lite 101,Books,Academic,3651.16
+102,  Book Ultra 102  ,Books,Academic,303.23
+103,Book Ultra 103,Books,Non-Fiction,413.98
+104,BOOK AIR 104,Books,Academic,4946.0
+105,Book Lite 105,Books,Fiction,1999.82
+106,Book Air 106,Books,Comics,3787.08
+107,Book Elite 107,Books,Non-Fiction,2525.39
+108,  Book Pro 108  ,Books,Fiction,1698.55
+109,Book Air 109,Books,Academic,3050.99
+110,Book Ultra 110,Books,Non-Fiction,1626.72
+111,Book Elite 111,Books,Academic,1531.21
+112,Book Air 112,Books,Comics,2685.08
+113,Book Smart 113,Books,Comics,1873.37
+114,Book Classic 114,Books,Fiction,3993.94
+115,Book Elite 115,Books,Fiction,4837.0
+116,Book Pro 116,Books,Non-Fiction,894.03
+117,Book Lite 117,Books,Academic,1248.87
+118,  Book Plus 118  ,Books,Fiction,1602.78
+119,Book Classic 119,Books,Non-Fiction,2081.37
+120,Book Pro 120,Books,Academic,2617.48

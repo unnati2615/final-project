@@ -1,0 +1,6 @@
+Found 31 orders with missing customer_id
+Found 0 orders with bad date format before fixing
+Found 5 customers with invalid emails
+Found 15 order_items referencing non-existent orders
+
+Customer ids with invalid emails: [87, 121, 139, 239, 263]
